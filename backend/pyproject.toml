@@ -1,0 +1,25 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "The backend for the Onboard-me project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.14",
+    "langchain-anthropic>=0.3.17",
+    "langchain-openai>=0.3.27",
+    "langgraph-cli[inmem]>=0.3.3",
+    "pydantic>=2.11.7",
+    "python-dotenv>=1.1.1",
+    "python-multipart>=0.0.20",
+    "uvicorn>=0.35.0",
+    "supabase",
+    "pydantic[email]",
+    "PyJWT[crypto]",
+    "langchain-mistralai>=0.2.10",
+    "unstructured[pdf,pptx]",
+    "pytesseract",
+    "composio>=1.0.0rc9",
+    "langchain-groq>=0.3.5",
+    "groq>=0.29.0",
+]
