@@ -58,7 +58,7 @@
 
   1. Clone the Repository
 
-  git clone https://github.com/GitHamza0206/onboard-me.git
+  git clone 
   cd onboard-me
 
   2. Backend Setup
